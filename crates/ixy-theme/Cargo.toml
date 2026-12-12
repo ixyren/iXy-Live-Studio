@@ -1,0 +1,10 @@
+[package]
+name = "ixy-theme"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+ixy-core = { path = "../ixy-core" }
+gpui.workspace = true

@@ -1,0 +1,28 @@
+[package]
+name = "ixy-app"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "ixy-live-studio"
+path = "src/main.rs"
+
+[dependencies]
+ixy-core = { path = "../ixy-core" }
+ixy-obs = { path = "../ixy-obs" }
+ixy-theme = { path = "../ixy-theme" }
+gpui.workspace = true
+gpui_platform.workspace = true
+image.workspace = true
+smallvec.workspace = true
+parking_lot.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+dirs.workspace = true
